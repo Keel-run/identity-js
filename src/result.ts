@@ -7,7 +7,7 @@
 //   if (err) { /* handle error */ }
 //   // user is typed as User (non-null) here
 
-import type { ApiError } from "./errors.js"
+import { ApiError } from "./errors.js"
 
 /**
  * A Go-style result tuple where exactly one element is non-null.
