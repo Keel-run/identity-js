@@ -3,7 +3,7 @@
 // Go-style [data, error] tuples for every API endpoint.
 //
 // @example
-//   import { Client, login } from "@keel/identity-js"
+//   import { Client, login } from "@Keel-run/identity-js"
 //   const c = new Client({ baseURL: "https://identity.keel.ph", auth: { type: "apiKey", key: "keel_key_..." } })
 //   const [resp, err] = await login(c, { email: "...", password: "..." })
 //   if (err) { console.error(err) }

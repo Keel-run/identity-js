@@ -3,7 +3,7 @@
 Production-ready TypeScript client for the [Keel Identity](https://github.com/Keel-run/identity) IAM service. Every API method returns a **Go-style `[data, error]` tuple** — exact one element is non-null, and TypeScript narrows the type automatically when you check `if (err)`.
 
 ```ts
-import { Client, login } from "@keel/identity-js"
+import { Client, login } from "@Keel-run/identity-js"
 
 const client = new Client({
   baseURL: "https://identity.keel.ph",
@@ -27,7 +27,7 @@ console.log(resp.user.email) // string
 ## Installation
 
 ```bash
-pnpm add @keel/identity-js
+pnpm add @Keel-run/identity-js
 ```
 
 Requires TypeScript 5+ or Node.js with ESM support (the package is `"type": "module"`).
@@ -305,7 +305,7 @@ The SDK uses the global `fetch` API — no polyfills needed in Node 18+.
 Wrap any promise to convert thrown errors into `Result<T>`:
 
 ```ts
-import { attempt } from "@keel/identity-js"
+import { attempt } from "@Keel-run/identity-js"
 
 const [user, err] = await attempt(fetchUserFromDb(id))
 ```
@@ -315,7 +315,7 @@ const [user, err] = await attempt(fetchUserFromDb(id))
 Build results manually for custom logic:
 
 ```ts
-import { ok, err, notFound } from "@keel/identity-js"
+import { ok, err, notFound } from "@Keel-run/identity-js"
 
 function findUser(id: string): Result<User> {
   const user = db.get(id)

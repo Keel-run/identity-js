@@ -1,8 +1,11 @@
 {
-  "name": "@keel/identity-js",
+  "name": "@Keel-run/identity-js",
   "version": "1.0.0",
   "description": "TypeScript SDK for Keel Identity & Access Management — Go-style [data, error] tuples",
   "type": "module",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
