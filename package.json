@@ -1,0 +1,30 @@
+{
+  "name": "@keel/identity-js",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for Keel Identity & Access Management — Go-style [data, error] tuples",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": ["keel", "identity", "iam", "auth", "sdk"],
+  "author": "Keel Platform",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@10.29.3",
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "typescript": "^7.0.2"
+  }
+}
